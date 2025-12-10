@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Element trong JavaScript</title>
+    <style>
+        .highlight { color: red; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1 id="title">Xin chào DOM!</h1>
+    <p class="description">Đây là một đoạn văn có class.</p>
+    <p class="description">Đây là đoạn văn thứ hai có cùng class.</p>
+    <button onclick="changeText()">Thay đổi nội dung</button>
+    <ul id="list">
+        <li>Phần tử 1</li>
+        <li>Phần tử 2</li>
+        <li>Phần tử 3</li>
+    </ul>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+<!-- FILE JS
+// Truy xuất bằng ID
+let title = document.getElementById("title");
+title.style.color = "blue"; // Đổi màu chữ
+
+// Truy xuất bằng TagName
+let paragraphs = document.getElementsByTagName("p");
+paragraphs[0].style.fontSize = "20px"; // Thay đổi kích thước chữ đoạn đầu tiên
+
+// Truy xuất bằng Class
+let descriptions = document.getElementsByClassName("description");
+descriptions[1].style.fontWeight = "bold"; // Làm đậm đoạn thứ hai
+
+// Truy xuất bằng CSS Selector
+let firstItem = document.querySelector("#list li");
+firstItem.style.backgroundColor = "yellow"; // Đổi màu nền phần tử đầu tiên
+
+let allItems = document.querySelectorAll("#list li");
+allItems.forEach(item => {
+    item.style.margin = "10px"; // Tăng khoảng cách giữa các mục
+});
+
+// Hàm thay đổi nội dung khi click button
+function changeText() {
+    title.textContent = "Nội dung đã thay đổi!";
+    descriptions[0].classList.add("highlight"); // Thêm class CSS để đổi màu chữ
+} -->

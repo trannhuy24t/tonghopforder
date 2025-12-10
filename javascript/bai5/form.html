@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./form.css">
+</head>
+<body>
+    <div class="wrapper">
+        <form action="" id="myform">
+            <marquee behavior="" direction=""><h1>Đăng Kí Tài Khoản</h1></marquee>
+            <div class="input-box">
+                <label for="hoten">ho va ten</label>
+                <input type="text" name="hoten" placeholder="nhap ten" id="hoten">
+            </div>
+            <div class="input-box">
+                <label for="email">nhap email</label>
+                <input type="email" name="email" placeholder="nhap email" id ="email">
+            </div>
+            <div class="input-box">
+                <label for="chontinh">chon tinh</label>
+                <select name="chontinh" id="chontinh">
+                     <option value="">-- Chọn tỉnh --</option>
+        <option value="hanoi">Hà Nội</option>
+        <option value="danang">Đà Nẵng</option>
+        <option value="tphcm">TP. Hồ Chí Minh</option>
+        <option value="angiang">An Giang</option>
+        <option value="dongnai">Đồng Nai</option>
+        <option value="thanhhoa">36</option>
+                </select>
+                <div style="margin-top: 10px;" class="input-box">
+    <label for="ghichu">Ghi chú:</label><br>
+    <textarea id="ghichu" name="ghichu" rows="3" cols="35" placeholder="Nhập ghi chú tại đây..."></textarea>
+</div>
+            </div>
+            <button type="submit" class="btn">dang ky</button>
+        </form>
+        <script>
+            document.getElementById("myform").addEventListener("submit", function(event){
+                event.preventDefault(); // không reload trang
+
+                // Lấy dữ liệu form
+                let data = {
+                    hoten: document.getElementById("hoten").value,
+                    email: document.getElementById("email").value,
+                    chontinh: document.getElementById("chontinh").value,
+                    ghichu: document.getElementById("ghichu").value
+                };
+
+                // In ra console
+                console.log("Dữ liệu form:", data);
+            });
+        </script>
+    </div>
+</body>
+</html>
